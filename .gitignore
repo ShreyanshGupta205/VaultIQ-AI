@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+backend/uploads/*
+!backend/uploads/.gitkeep
+test_delete.js
+test_ui_delete.js
+test_document.txt
+test_file.txt
